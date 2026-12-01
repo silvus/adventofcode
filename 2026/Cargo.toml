@@ -1,0 +1,9 @@
+[package]
+name = "adventofcode_2026"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+env_logger = "0.11.8"
+log = "0.4.28"

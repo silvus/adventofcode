@@ -3,7 +3,7 @@
 version = 4
 
 [[package]]
-name = "adventofcode"
+name = "adventofcode_2025"
 version = "1.0.0"
 dependencies = [
  "clap",
